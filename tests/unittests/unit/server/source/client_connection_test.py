@@ -61,6 +61,33 @@ class ClientConnectionTest(unittest.TestCase):
         self.assertEqual(src.protocol.more, 2)
 
 
+class ClientConnectionEncodeTeardownTest(unittest.TestCase):
+
+    def test_stop_encode_thread_queues_at_end_handlers_before_marker(self):
+        from xpra.server.source.client_connection import ClientConnection
+
+        queued = []
+
+        def record(item):
+            queued.append(item)
+
+        conn = ClientConnection(None, lambda: None, lambda *_a: None)
+        conn.queue_encode = record
+        seen = []
+
+        conn.call_in_encode_thread_at_end(lambda tag: seen.append(tag), "mmap")
+        conn.call_in_encode_thread_at_end(lambda tag: seen.append(tag), "cuda")
+        conn.stop_encode_thread()
+
+        self.assertEqual(len(queued), 3)
+        self.assertIsNone(queued[-1])
+        for item in queued[:-1]:
+            optional, fn, args = item
+            self.assertFalse(optional)
+            fn(*args)
+        self.assertEqual(seen, ["mmap", "cuda"])
+
+
 def main():
     unittest.main()
 
