@@ -1,19 +1,19 @@
 Package: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 57
-Depends: xpra-client (= 8.0~5e14cfd.rafaelgaspar.12), xpra-client-gtk3 (= 8.0~5e14cfd.rafaelgaspar.12), xpra-server (= 8.0~5e14cfd.rafaelgaspar.12), xpra-codecs (= 8.0~5e14cfd.rafaelgaspar.12)
-Recommends: xpra-audio (= 8.0~5e14cfd.rafaelgaspar.12), xpra-x11 (= 8.0~5e14cfd.rafaelgaspar.12), xpra-codecs-extras (= 8.0~5e14cfd.rafaelgaspar.12)
-Suggests: xpra-codecs-nvidia (= 8.0~5e14cfd.rafaelgaspar.12), xpra-codecs-amd (= 8.0~5e14cfd.rafaelgaspar.12), xpra-server-wayland (= 8.0~5e14cfd.rafaelgaspar.12), xpra-wayland (= 8.0~5e14cfd.rafaelgaspar.12)
+Depends: xpra-client (= 8.0~d08b417.rafaelgaspar.13), xpra-client-gtk3 (= 8.0~d08b417.rafaelgaspar.13), xpra-server (= 8.0~d08b417.rafaelgaspar.13), xpra-codecs (= 8.0~d08b417.rafaelgaspar.13)
+Recommends: xpra-audio (= 8.0~d08b417.rafaelgaspar.13), xpra-x11 (= 8.0~d08b417.rafaelgaspar.13), xpra-codecs-extras (= 8.0~d08b417.rafaelgaspar.13)
+Suggests: xpra-codecs-nvidia (= 8.0~d08b417.rafaelgaspar.13), xpra-codecs-amd (= 8.0~d08b417.rafaelgaspar.13), xpra-server-wayland (= 8.0~d08b417.rafaelgaspar.13), xpra-wayland (= 8.0~d08b417.rafaelgaspar.13)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 46744
-SHA256: 29f38108698ab51f245af57f24f154e9a193b65f97b59ffc2c2ced7436ad51a7
-SHA1: a10cb88da72dfdc99e322c8d9a821ab18836fabb
-MD5sum: 421b98500659cf289563afcdf7a78695
+Filename: pool/main/x/xpra/xpra_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 46724
+SHA256: 7171e4439eb8b997e368d9639b53ae528336e52852a4f236130102b296d542af
+SHA1: f830eb5bb54d4e757723e45ef672662f12a94e93
+MD5sum: a8a97db4137b4df7ac63e37535e8a213
 Description: tool to detach/reattach running X programs
  Xpra gives you the functionality of GNU Screen for X applications.
  .
@@ -27,11 +27,11 @@ Description: tool to detach/reattach running X programs
 
 Package: xpra-audio
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 221
-Depends: xpra-common (= 8.0~5e14cfd.rafaelgaspar.12), python3:any (>= 3.6~), python3-gst-1.0, gstreamer1.0-plugins-base
+Depends: xpra-common (= 8.0~d08b417.rafaelgaspar.13), python3:any (>= 3.6~), python3-gst-1.0, gstreamer1.0-plugins-base
 Recommends: gstreamer1.0-tools, gstreamer1.0-alsa, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly
 Suggests: xpra-audio-server
 Conflicts: python2-xpra, python3-xpra, xpra (<< 5)
@@ -39,69 +39,69 @@ Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 5)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-audio_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 80092
-SHA256: 4a1827ca846fbe2b531338289432bd71293c6a90f10ef90ee76cdf99f4e3cf82
-SHA1: 063938d209ed549fa74e6a285cbd7eaeadf1d2bf
-MD5sum: c04b9cf2cc8cef57469e65f5838d40ec
+Filename: pool/main/x/xpra/xpra-audio_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 80084
+SHA256: be984a357aef5b8764906651c648456a09847f2b8d0c98af30b924067dd3c259
+SHA1: 7386c68375ba27f396728179c07ad965dac64884
+MD5sum: 93dbda46416723ff1420ca8db9a9efe5
 Description: Components required for xpra audio forwarding,
  used by both client and servers.
 
 Package: xpra-audio-server
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 58
-Depends: xpra-audio (= 8.0~5e14cfd.rafaelgaspar.12), pulseaudio, gstreamer1.0-pulseaudio, pulseaudio-utils
+Depends: xpra-audio (= 8.0~d08b417.rafaelgaspar.13), pulseaudio, gstreamer1.0-pulseaudio, pulseaudio-utils
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-audio-server_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 46168
-SHA256: 03d474d6d10dc5123806fddb82e8e3d3ba4237bd0aeaf7781407fe04b00369d1
-SHA1: 214166dbfd1e8cb77e9f11798cd67f824c0fe554
-MD5sum: 448981fc390755c9f76e544868d61d47
+Filename: pool/main/x/xpra/xpra-audio-server_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 46172
+SHA256: ae46a6c4d25081a0fdf9cbedf10a710454b664bec812e09fd60578c6d301e93d
+SHA1: 5c8f88a469371831305f86825a67523799eb80c0
+MD5sum: 33ae3747678bdd043e972f65919ff343
 Description: Components required for xpra audio forwarding,
  on the server side.
 
 Package: xpra-client
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 381
-Depends: xpra-common (= 8.0~5e14cfd.rafaelgaspar.12), python3:any (>= 3.6~)
-Recommends: python3-socks, gir1.2-nm-1.0, gir1.2-notify-0.7, xpra-client-gtk3 (= 8.0~5e14cfd.rafaelgaspar.12)
+Depends: xpra-common (= 8.0~d08b417.rafaelgaspar.13), python3:any (>= 3.6~)
+Recommends: python3-socks, gir1.2-nm-1.0, gir1.2-notify-0.7, xpra-client-gtk3 (= 8.0~d08b417.rafaelgaspar.13)
 Suggests: python-psutil, openssh-client, sshpass
 Conflicts: python2-xpra, python3-xpra, xpra (<< 5)
 Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 5)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-client_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 110912
-SHA256: b6cd2c289d19714d48ef420b8b8099fa6c903a6f8e42d2b8f66e518dde7aa9f4
-SHA1: 269638d5e77ff0a5b4dc771ece300d8eae6dc598
-MD5sum: c9d76b521faa5e0643ed59c4de64fa1e
+Filename: pool/main/x/xpra/xpra-client_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 110948
+SHA256: 3c0ec3600d6d27a780f366ed03a6f0ca25178ffebaf2b5854eb9666b71ccb675
+SHA1: eafd8c48a4b2675223cd97472061cf2042a38a16
+MD5sum: c06aa9e5357e304f1e5c994a2d4dbc70
 Description: tool to detach/reattach running X programs,
  this is the client component without the GUI part
 
 Package: xpra-client-gnome
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 80
-Depends: xpra-client-gtk3 (= 8.0~5e14cfd.rafaelgaspar.12), gnome-shell-extension-top-icons-plus, gnome-shell-extension-appindicator
+Depends: xpra-client-gtk3 (= 8.0~d08b417.rafaelgaspar.13), gnome-shell-extension-top-icons-plus, gnome-shell-extension-appindicator
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-client-gnome_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 53652
-SHA256: 5b8fae3a5901c22b2b4426007d519eb8a054aa51158cd3b31a58094084ea3c8d
-SHA1: f1951d6082e8346c467cb5d4dd4ac2768a576449
-MD5sum: b36852b68947ef69b0dc4a0e59426f87
+Filename: pool/main/x/xpra/xpra-client-gnome_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 53660
+SHA256: 0e759a76becdd744d3fcb71c6ba5144478c66a8eff597b3a55300eb0feda6695
+SHA1: 9c05252f500dca66dc64fc5e1b9b8e67ada5da6d
+MD5sum: 59f6979ef908d71dd85b31e0f4a08fc8
 Description: This package installs the GNOME Shell extensions
  that can help in restoring the system tray functionality.
  It also includes the input-source-manager@xpra_org extension which
@@ -109,256 +109,256 @@ Description: This package installs the GNOME Shell extensions
 
 Package: xpra-client-gtk3
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
-Installed-Size: 1228
-Depends: xpra-client (= 8.0~5e14cfd.rafaelgaspar.12), python3:any (>= 3.6~), gir1.2-gtk-3.0, python3-cairo, python3-gi-cairo, python3-pil
-Recommends: xpra-codecs (= 8.0~5e14cfd.rafaelgaspar.12), xpra-audio (= 8.0~5e14cfd.rafaelgaspar.12), xpra-codecs-extras (= 8.0~5e14cfd.rafaelgaspar.12), xpra-x11 (= 8.0~5e14cfd.rafaelgaspar.12), python3-opengl, python3-fido2, gir1.2-ayatanaappindicator3-0.1, gir1.2-ibus-1.0
-Suggests: xpra-codecs-nvidia (= 8.0~5e14cfd.rafaelgaspar.12), python-psutil, python3-libcamera, xpra-client-gnome, pinentry-gnome3
+Installed-Size: 1230
+Depends: xpra-client (= 8.0~d08b417.rafaelgaspar.13), python3:any (>= 3.6~), gir1.2-gtk-3.0, python3-cairo, python3-gi-cairo, python3-pil
+Recommends: xpra-codecs (= 8.0~d08b417.rafaelgaspar.13), xpra-audio (= 8.0~d08b417.rafaelgaspar.13), xpra-codecs-extras (= 8.0~d08b417.rafaelgaspar.13), xpra-x11 (= 8.0~d08b417.rafaelgaspar.13), python3-opengl, python3-fido2, gir1.2-ayatanaappindicator3-0.1, gir1.2-ibus-1.0
+Suggests: xpra-codecs-nvidia (= 8.0~d08b417.rafaelgaspar.13), python-psutil, python3-libcamera, xpra-client-gnome, pinentry-gnome3
 Conflicts: python2-xpra, python3-xpra, xpra (<< 5)
 Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 5)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-client-gtk3_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 257224
-SHA256: 14a55f3c2753dfdb04c84c6e7d1e1abe88f701a454c03ea078c0deb1387abdc0
-SHA1: 18d0fd00ec9101bf68de07f2e3c480936804b7f8
-MD5sum: e64ab2b76200143cab4d27f3edb94d71
+Filename: pool/main/x/xpra/xpra-client-gtk3_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 257788
+SHA256: ca831c3d6a48d9d9c9156b4c1732241983f588423b41d7ac9065ea09b5e027f7
+SHA1: 5d0caf7591bf8bbe3e01366380a7a9f0d4823888
+MD5sum: 55cda90256ee926d3294e1ab7f2bcf66
 Description: tool to detach/reattach running X programs,
  this is the xpra client user interface using GTK3
 
 Package: xpra-client-qt6
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 85
-Depends: xpra-client (= 8.0~5e14cfd.rafaelgaspar.12), python3:any (>= 3.6~), python3-pil, python3-pyqt6
+Depends: xpra-client (= 8.0~d08b417.rafaelgaspar.13), python3:any (>= 3.6~), python3-pil, python3-pyqt6
 Conflicts: python2-xpra, python3-xpra, xpra (<< 5)
 Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 5)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-client-qt6_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 52432
-SHA256: a15db9e6023b9566a80a6489fe796a5ad7cb5efbfe3d15a1278386ee6ebe751f
-SHA1: 3bfce041cab6796d5edd6f457fc615aa72ad6fdd
-MD5sum: fd3ec9b273dc9f1f1678800eed1735a1
+Filename: pool/main/x/xpra/xpra-client-qt6_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 52436
+SHA256: 44cedddfa9fa39fedd4817da181a956c3824b9af8deafa3b2badb726c3ecb853
+SHA1: 2ee256fa5753f29a460c0a1de544bfec1f443060
+MD5sum: 7ea763bc2c60f047120215f3ed0b338e
 Description: tool to detach/reattach running X programs,
  this is the xpra client user interface using PyQt6
 
 Package: xpra-client-terminal
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 233
-Depends: xpra-client-gtk3 (= 8.0~5e14cfd.rafaelgaspar.12), python3:any (>= 3.6~)
+Depends: xpra-client-gtk3 (= 8.0~d08b417.rafaelgaspar.13), python3:any (>= 3.6~)
 Conflicts: python2-xpra, python3-xpra, xpra (<< 5)
 Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 5)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-client-terminal_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 85060
-SHA256: 3b12d045b89f842e1318f4641b971e303946cf173263777fdab0764c908f5228
-SHA1: 870a585cbed71c9e4e23db6a18dcf7cf7704b147
-MD5sum: 85710370ba9aeb53d226e4530fe6b15f
+Filename: pool/main/x/xpra/xpra-client-terminal_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 85072
+SHA256: e1dd6fc8fee01abfcda667cfaccbb9fc3d9527b43d999c906e383273c6bd1e3e
+SHA1: c74d5156067450d4eafa4a17cf3fa966078a349b
+MD5sum: ae1696aaaabec318eea626ca507af0b4
 Description: tool to detach/reattach running X programs,
  this is the xpra client rendering to a terminal emulator
  using the kitty graphics protocol
 
 Package: xpra-codecs
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 4393
-Depends: xpra-common (= 8.0~5e14cfd.rafaelgaspar.12), libaom3 (>= 3.2.0), libc6 (>= 2.27), libdav1d7 (>= 0.1.0), libdrm2 (>= 2.4.65), libopenh264-8 (>= 2.7.0+dfsg), libopenjph0.33 (>= 0.33.0), libstdc++6 (>= 4.1.1), libturbojpeg0 (>= 1:1.4.0), libva-drm2 (>= 1.1.0), libva2 (>= 2.2.0), libvpl2 (>= 1:2.17.0), libvpx12 (>= 1.16.0), libwebp7 (>= 1.6.0), libx264-165 (>= 2:0.165.3223+git20250910.0480cb0), libyuv0 (>= 0.0.1991), python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~)
+Depends: xpra-common (= 8.0~d08b417.rafaelgaspar.13), libaom3 (>= 3.2.0), libc6 (>= 2.27), libdav1d7 (>= 0.1.0), libdrm2 (>= 2.4.65), libopenh264-8 (>= 2.7.0+dfsg), libopenjph0.33 (>= 0.33.0), libstdc++6 (>= 4.1.1), libturbojpeg0 (>= 1:1.4.0), libva-drm2 (>= 1.1.0), libva2 (>= 2.2.0), libvpl2 (>= 1:2.17.0), libvpx12 (>= 1.16.0), libwebp7 (>= 1.6.0), libx264-165 (>= 2:0.165.3223+git20250910.0480cb0), libyuv0 (>= 0.0.1991), python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~)
 Recommends: libpipewire-0.3-0t64
-Suggests: v4l2loopback-dkms, xpra-codecs-nvidia (= 8.0~5e14cfd.rafaelgaspar.12), xpra-codecs-amd (= 8.0~5e14cfd.rafaelgaspar.12)
+Suggests: v4l2loopback-dkms, xpra-codecs-nvidia (= 8.0~d08b417.rafaelgaspar.13), xpra-codecs-amd (= 8.0~d08b417.rafaelgaspar.13)
 Conflicts: python2-xpra, python3-xpra, xpra (<< 5)
 Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 5)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-codecs_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 1247192
-SHA256: 6d7b928b83c2416ab464af4c54dfd5a6b0e23cdb254e7217004ae2a30e3fbda0
-SHA1: 371a51988b5118997ce20dee1e088d9da07afb59
-MD5sum: 419f5db42b8525073f5b2e2ebb603633
+Filename: pool/main/x/xpra/xpra-codecs_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 1247696
+SHA256: e015421b1c8348fe3c9225bf60f01b7988c7644cafa5d363540ae1d5ddb74fd5
+SHA1: 153b8f7909d48d5bc15641356dce94ae8cf3461e
+MD5sum: f0729f94764925ab32dcda3ad8420615
 Description: Picture and video codecs
  for the xpra server and client.
 
 Package: xpra-codecs-amd
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 56
-Depends: xpra-codecs (= 8.0~5e14cfd.rafaelgaspar.12), amf-amdgpu-pro
-Enhances: xpra-codecs (= 8.0~5e14cfd.rafaelgaspar.12)
+Depends: xpra-codecs (= 8.0~d08b417.rafaelgaspar.13), amf-amdgpu-pro
+Enhances: xpra-codecs (= 8.0~d08b417.rafaelgaspar.13)
 Conflicts: python2-xpra, python3-xpra, xpra (<< 5), xpra-codecs (<< 6)
 Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 5)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-codecs-amd_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 46160
-SHA256: ef09b14710e1f30f5aae80ab1c1080e09adc79845e950162fd3590c68c64c005
-SHA1: a38e9fdaf19b04318215b2ac4ea43daf0732d2bf
-MD5sum: a0a39ae0c5537250f8336cc4019d7f71
+Filename: pool/main/x/xpra/xpra-codecs-amd_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 46164
+SHA256: f96fadae250162cd2ae5817f42211298b1c40b1262f1bd3fdb2decfe90da4a47
+SHA1: 16e0e6cd8fc696ed0669764b956a9a8c1d7c6f30
+MD5sum: 4998641a7b331c068df1b5839d0d8659
 Description: Proprietary AMD video codecs
  for the xpra server and client.
 
 Package: xpra-codecs-extras
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 405
-Depends: xpra-codecs (= 8.0~5e14cfd.rafaelgaspar.12), libavif16 (>= 1.4.2), libc6 (>= 2.4), libde265-0 (>= 1.0.7), python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~)
+Depends: xpra-codecs (= 8.0~d08b417.rafaelgaspar.13), libavif16 (>= 1.4.2), libc6 (>= 2.4), libde265-0 (>= 1.0.7), python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~)
 Suggests: python3-torchvision
-Enhances: xpra-codecs (= 8.0~5e14cfd.rafaelgaspar.12)
+Enhances: xpra-codecs (= 8.0~d08b417.rafaelgaspar.13)
 Conflicts: python2-xpra, python3-xpra, xpra (<< 5), xpra-codecs (<< 6)
 Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 5)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-codecs-extras_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 151732
-SHA256: c6b7e9aad420beac803e209ab54bfb32743b6cd86f601c5aa4f87751c0fe25f5
-SHA1: c9bfac59d57ba106a4167fa4f67131a767394991
-MD5sum: c251e93ffee3a66da13ef1eaeb032622
+Filename: pool/main/x/xpra/xpra-codecs-extras_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 151644
+SHA256: b2e9e125dcaf8524e7c8e56dcae38e594f455079ef064be2ef2d1440de864a4b
+SHA1: 990afc3b1f23f0cc54810e3f2c4699f913f35a80
+MD5sum: 394c3e7b369794ce55d389f75f7d81ea
 Description: Extra picture and video codecs
  for the xpra server and client.
 
 Package: xpra-codecs-nvidia
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 1921
-Depends: xpra-codecs (= 8.0~5e14cfd.rafaelgaspar.12), python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~)
+Depends: xpra-codecs (= 8.0~d08b417.rafaelgaspar.13), python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~)
 Recommends: python3-pycuda, libnvidia-encode1, libnvjpeg, libnvidia-fbc1
-Enhances: xpra-codecs (= 8.0~5e14cfd.rafaelgaspar.12)
+Enhances: xpra-codecs (= 8.0~d08b417.rafaelgaspar.13)
 Conflicts: python2-xpra, python3-xpra, xpra (<< 5), xpra-codecs (<< 6)
 Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 5)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-codecs-nvidia_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 451916
-SHA256: 46ef9a28dfa78917253774d2609b6bed2cc2309f7cbdaf6a962ed575c5ae89be
-SHA1: 8e84af1dd4a89c737d09b0f43c4e05e44fe0eb4b
-MD5sum: 29906ccf3ad7a9a5b7a21d24b41d861d
+Filename: pool/main/x/xpra/xpra-codecs-nvidia_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 451964
+SHA256: 8c5698db591f9e91bd4cfb5081bb5262f155bced98f610ff28151d2996262d1e
+SHA1: c88bbf8d87a6a65109fa1ebf1db5eef3ee6481ee
+MD5sum: 36c997281fbce9da0094c0c21b698caf
 Description: Proprietary nvidia picture and video codecs
  for the xpra server and client: nvfbc, nvjpeg and nvenc.
 
 Package: xpra-common
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
-Installed-Size: 15910
+Installed-Size: 15915
 Depends: python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~), libc6 (>= 2.14), libcairo2 (>= 1.6.0), liblz4-1 (>= 1.8.2), libpam0g (>= 0.99.7.1), libseccomp2 (>= 2.1.0), libx11-6, libxxhash0 (>= 0.7.0), libzstd1 (>= 1.5.4), python3-gi, gir1.2-glib-2.0
 Recommends: libqrencode4 (>= 3.3.0), libbrotli1 (>= 0.6.0), python3-asyncssh, python3-paramiko, python3-dnspython, python3-cryptography, python3-aioquic (>= 1.9.0), python3-zeroconf, python3-netifaces, python3-cups
 Suggests: openssh-server, python3-yaml
 Conflicts: python2-xpra, python3-xpra, xpra (<< 5)
-Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 8.0~5e14cfd.rafaelgaspar.12), xpra-server (<< 8.0~5e14cfd.rafaelgaspar.12)
-Replaces: xpra-server (<< 8.0~5e14cfd.rafaelgaspar.12)
+Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 8.0~d08b417.rafaelgaspar.13), xpra-server (<< 8.0~d08b417.rafaelgaspar.13)
+Replaces: xpra-server (<< 8.0~d08b417.rafaelgaspar.13)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-common_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 8718104
-SHA256: 38a9b9ace8e7a28ff890affb2574c27e4d036d4fbf011ddf6891bb1a3c217836
-SHA1: e0d9b0787d7b8a8121b914f8ce8b9f078ec97e31
-MD5sum: 8a8d7a56b05b3864c17c72dcbd3bddd5
+Filename: pool/main/x/xpra/xpra-common_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 8719196
+SHA256: ffa216c37e530c29c45b5674d175815983588d7346993ae40a023b591246ea45
+SHA1: 71b34ea39a72077e0421e3225f9ebe98049a3bf9
+MD5sum: 850cba8cb72738f50ac0c91999c750cf
 Description: tool to detach/reattach running X programs,
  this is the common components for all xpra sub-packages
 
 Package: xpra-server
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 2273
-Depends: xpra-common (= 8.0~5e14cfd.rafaelgaspar.12), python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~), python3-cairo, python3-pil, openssl, xserver-xorg-core, xserver-xorg-video-dummy, xvfb, keyboard-configuration, adduser
-Recommends: xpra-codecs (= 8.0~5e14cfd.rafaelgaspar.12), xpra-audio-server, xpra-codecs-extras (= 8.0~5e14cfd.rafaelgaspar.12), xpra-x11 (= 8.0~5e14cfd.rafaelgaspar.12), xpra-html5, python3-gi-cairo, libsystemd, libc6 (>= 2.4), python3-dbus, dbus-x11, ibus, python3-setproctitle, python3-xdg, python3-watchdog, gir1.2-rsvg-2.0, gir1.2-ibus-1.0, cups-filters, cups-common, cups-pdf, cups-daemon, xterm
-Suggests: xpra-codecs-nvidia (= 8.0~5e14cfd.rafaelgaspar.12), xpra-codecs-amd (= 8.0~5e14cfd.rafaelgaspar.12), openssh-server, python3-opengl, gir1.2-gtk-3.0, python3-kerberos, python3-gssapi, python3-scramp, python3-oauthlib
+Depends: xpra-common (= 8.0~d08b417.rafaelgaspar.13), python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~), python3-cairo, python3-pil, openssl, xserver-xorg-core, xserver-xorg-video-dummy, xvfb, keyboard-configuration, adduser
+Recommends: xpra-codecs (= 8.0~d08b417.rafaelgaspar.13), xpra-audio-server, xpra-codecs-extras (= 8.0~d08b417.rafaelgaspar.13), xpra-x11 (= 8.0~d08b417.rafaelgaspar.13), xpra-html5, python3-gi-cairo, libsystemd, libc6 (>= 2.4), python3-dbus, dbus-x11, ibus, python3-setproctitle, python3-xdg, python3-watchdog, gir1.2-rsvg-2.0, gir1.2-ibus-1.0, cups-filters, cups-common, cups-pdf, cups-daemon, xterm
+Suggests: xpra-codecs-nvidia (= 8.0~d08b417.rafaelgaspar.13), xpra-codecs-amd (= 8.0~d08b417.rafaelgaspar.13), openssh-server, python3-opengl, gir1.2-gtk-3.0, python3-kerberos, python3-gssapi, python3-scramp, python3-oauthlib
 Conflicts: python2-xpra, python3-xpra, xpra (<< 5)
 Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 5)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-server_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 483620
-SHA256: 787ace77e8e08dc78c555b13213d95bfeee7070a3e6faf54ff40323d0ab7ad4b
-SHA1: 9fa452e146a2f9830bd3d0c04b44c34642686850
-MD5sum: c64a67a71c869850aa6ed3dd641d1c40
+Filename: pool/main/x/xpra/xpra-server_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 484240
+SHA256: 6369cdb01fa2456cf4576703927682e53e6c2eff217a505eb7dbb3c5e37629f4
+SHA1: 45173b8ed1aea6ea86b469e1c69ea21ef168c864
+MD5sum: 8c986df0855947316d45241858b54510
 Description: tool to detach/reattach running X programs,
  this is server component allowing you to start sessions
 
 Package: xpra-server-wayland
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 1412
-Depends: xpra-server (= 8.0~5e14cfd.rafaelgaspar.12), xpra-wayland (= 8.0~5e14cfd.rafaelgaspar.12), python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~), libc6 (>= 2.17), libwayland-server0 (>= 1.14.91), libwlroots-0.20 (>= 0.20.0~)
+Depends: xpra-server (= 8.0~d08b417.rafaelgaspar.13), xpra-wayland (= 8.0~d08b417.rafaelgaspar.13), python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~), libc6 (>= 2.17), libwayland-server0 (>= 1.14.91), libwlroots-0.20 (>= 0.20.0~)
 Conflicts: python2-xpra, python3-xpra, xpra (<< 5)
 Breaks: python2-xpra (<< 5), python3-xpra (<< 5), xpra (<< 5)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-server-wayland_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 406972
-SHA256: 3b6e76e17939623e042a478f07e1a93b0b413ce2b8ede858201e0edd6e7092e5
-SHA1: c6c1ce1396c8a4881ea29f685fca88216c81ff8a
-MD5sum: 5b178b286a4df7b52053f66bdd8a3fc6
+Filename: pool/main/x/xpra/xpra-server-wayland_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 406352
+SHA256: 0ad445c43176c017906b7145239597e55012ca41e5fbfef580d1004686ec1dc9
+SHA1: d5674c234539ab1e51a342f2e20637b2c38661bf
+MD5sum: 2265d3b856af973d2e11324557207184
 Description: tool to detach/reattach running X programs,
  this is the experimental xpra server using wayland as backend
 
 Package: xpra-wayland
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
 Installed-Size: 107
-Depends: xpra-common (= 8.0~5e14cfd.rafaelgaspar.12), python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~), libc6 (>= 2.4), libwayland-client0 (>= 1.0.2)
-Breaks: xpra-common (<< 8.0~5e14cfd.rafaelgaspar.12)
-Replaces: xpra-common (<< 8.0~5e14cfd.rafaelgaspar.12)
+Depends: xpra-common (= 8.0~d08b417.rafaelgaspar.13), python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~), libc6 (>= 2.4), libwayland-client0 (>= 1.0.2)
+Breaks: xpra-common (<< 8.0~d08b417.rafaelgaspar.13)
+Replaces: xpra-common (<< 8.0~d08b417.rafaelgaspar.13)
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-wayland_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 61284
-SHA256: 3bed0faaab7876802bc29cf90e706c7faff3dd37ea29802e8a4bf685b063e2dd
-SHA1: 858352eb1af7e384fda79544e03647444532f9be
-MD5sum: 87057891d851ee4234b3d91a192a185a
+Filename: pool/main/x/xpra/xpra-wayland_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 61288
+SHA256: 30fa3627216bdc11835482ff63e76c46cdbd76afc7b932382e142cc79b1e7d9f
+SHA1: c12d2a36065618c444835c4f27c378ef3fa87f22
+MD5sum: dce3fee9549541b130c087cf4c80b7eb
 Description: tool to detach/reattach running X programs,
  this package contains the base xpra wayland support,
  including the `xpra wait-for-wayland` subcommand
 
 Package: xpra-x11
 Source: xpra
-Version: 8.0~5e14cfd.rafaelgaspar.12
+Version: 8.0~d08b417.rafaelgaspar.13
 Architecture: amd64
 Maintainer: Antoine Martin <antoine@xpra.org>
-Installed-Size: 3786
+Installed-Size: 3788
 Depends: python3 (<< 3.15), python3 (>= 3.14~), python3:any (>= 3.6~), libc6 (>= 2.14), libglib2.0-0t64 (>= 2.12.0), libx11-6 (>= 2:1.2.99.901), libxcomposite1 (>= 1:0.4.6), libxcursor1 (>> 1.1.2), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxi6 (>= 2:1.2.99.4), libxkbfile1 (>= 1:1.1.0), libxpresent1 (>= 1.0.1), libxrandr2 (>= 2:1.5.0), libxres1 (>= 2:1.2.1), libxtst6 (>= 2:1.2.6), python3-cairo, python3-gi
 Recommends: python3-lxml
 Homepage: https://xpra.org/
 Priority: optional
 Section: x11
-Filename: pool/main/x/xpra/xpra-x11_8.0~5e14cfd.rafaelgaspar.12_amd64.deb
-Size: 974308
-SHA256: d45bb6d841eecbefadf9125002388dfc5ef7969facc0495b56e27fedc5b888b6
-SHA1: 4443b2c8822cb63de1b87ad473e80de06c60c757
-MD5sum: 04dbc68b2bb7208796068825fe8bb87a
+Filename: pool/main/x/xpra/xpra-x11_8.0~d08b417.rafaelgaspar.13_amd64.deb
+Size: 975096
+SHA256: b8da8eb12459d87eda66475c49d2d12650e8bc9b85e45a8fce6c6eac820103ca
+SHA1: 78660babe664c68345952f8afadabca082bad4c4
+MD5sum: 4c14b0c417b5aceb1c54cc6c64bd4f61
 Description: tool to detach/reattach running X programs,
  this package contains the X11 bindings
  used by both the server and client under X11
